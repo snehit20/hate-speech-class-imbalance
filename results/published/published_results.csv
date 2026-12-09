@@ -1,0 +1,20 @@
+experiment_id,method,category,model,data_imbalance,model_imbalance,accuracy,macro_f1,hate_recall,hate_f1,source_table
+svm_baseline,SVM + Baseline,baseline,svm,none,none,0.89,,0.18,,Abstract / Section 4.1
+svm_undersampling,SVM + Undersampling,data_level,svm,undersampling,none,0.78,0.65,0.67,0.33,Table 3
+svm_oversampling,SVM + Oversampling,data_level,svm,oversampling,none,0.85,0.69,0.43,0.34,Table 3
+svm_smote,SVM + SMOTE,data_level,svm,smote,none,0.85,0.69,0.45,0.33,Table 3
+bert_smote,BERT + SMOTE,data_level,bert,smote,none,0.89,0.72,0.34,0.35,Table 3
+bert_undersampling,BERT + Undersampling,data_level,bert,undersampling,none,0.80,0.70,0.83,0.36,Table 3
+bert_oversampling,BERT + Oversampling,data_level,bert,oversampling,none,0.90,0.74,0.43,0.43,Table 3
+svm_weighted,SVM + Weighted Loss,model_level,svm,none,weighted,0.88,0.71,0.38,0.37,Table 4
+bert_weighted,BERT + Weighted Loss,model_level,bert,none,weighted,0.90,0.78,0.58,0.51,Table 4
+bert_focal,BERT + Focal Loss,model_level,bert,none,focal,0.90,0.75,0.43,0.45,Table 4
+svm_weighted_undersampling,SVM + Weighted + Undersampling,hybrid,svm,undersampling,weighted,0.80,0.67,0.69,0.35,Table 5
+bert_focal_oversampling,BERT + Focal + Oversampling,hybrid,bert,oversampling,focal,0.91,0.75,0.39,0.43,Table 5
+svm_oversampling_weighted,SVM + Oversampling + Weighted,hybrid,svm,oversampling,weighted,0.87,0.68,0.31,0.32,Table 5
+bert_oversampling_weighted,BERT + Oversampling + Weighted,hybrid,bert,oversampling,weighted,0.81,0.77,0.44,0.48,Table 5
+bert_undersampling_focal,BERT + Undersampling + Focal,hybrid,bert,undersampling,focal,0.91,0.75,0.40,0.44,Table 5
+bert_undersampling_weighted,BERT + Undersampling + Weighted,hybrid,bert,undersampling,weighted,0.90,0.77,0.59,0.50,Table 5
+svm_smote_weighted,SVM + SMOTE + Weighted,hybrid,svm,smote,weighted,0.85,0.68,0.45,0.33,Table 5
+bert_smote_focal,BERT + SMOTE + Focal,hybrid,bert,smote,focal,0.46,0.41,0.63,0.14,Table 5
+bert_smote_weighted,BERT + SMOTE + Weighted,hybrid,bert,smote,weighted,0.43,0.38,0.59,0.14,Table 5

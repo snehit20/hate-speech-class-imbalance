@@ -1,0 +1,26 @@
+{
+  "paper_title": "Addressing Class Imbalance in Hate Speech Detection: A Comparative Study",
+  "authors": ["Snehit Singh", "Merry K.P"],
+  "note": "Exact published figures from Abstract, Section 4.1, and Tables 3, 4, and 5. Never overwrite.",
+  "results": [
+    {"experiment_id": "svm_baseline", "method": "SVM + Baseline", "category": "baseline", "accuracy": 0.89, "macro_f1": null, "hate_recall": 0.18, "hate_f1": null, "source": "Abstract / Section 4.1 (approx 0.88-0.89 acc, 0.18-0.27 hate recall with LR/SVM)"},
+    {"experiment_id": "svm_undersampling", "method": "SVM + Undersampling", "category": "data_level", "accuracy": 0.78, "macro_f1": 0.65, "hate_recall": 0.67, "hate_f1": 0.33, "source": "Table 3"},
+    {"experiment_id": "svm_oversampling", "method": "SVM + Oversampling", "category": "data_level", "accuracy": 0.85, "macro_f1": 0.69, "hate_recall": 0.43, "hate_f1": 0.34, "source": "Table 3"},
+    {"experiment_id": "svm_smote", "method": "SVM + SMOTE", "category": "data_level", "accuracy": 0.85, "macro_f1": 0.69, "hate_recall": 0.45, "hate_f1": 0.33, "source": "Table 3"},
+    {"experiment_id": "bert_smote", "method": "BERT + SMOTE", "category": "data_level", "accuracy": 0.89, "macro_f1": 0.72, "hate_recall": 0.34, "hate_f1": 0.35, "source": "Table 3"},
+    {"experiment_id": "bert_undersampling", "method": "BERT + Undersampling", "category": "data_level", "accuracy": 0.80, "macro_f1": 0.70, "hate_recall": 0.83, "hate_f1": 0.36, "source": "Table 3"},
+    {"experiment_id": "bert_oversampling", "method": "BERT + Oversampling", "category": "data_level", "accuracy": 0.90, "macro_f1": 0.74, "hate_recall": 0.43, "hate_f1": 0.43, "source": "Table 3"},
+    {"experiment_id": "svm_weighted", "method": "SVM + Weighted Loss", "category": "model_level", "accuracy": 0.88, "macro_f1": 0.71, "hate_recall": 0.38, "hate_f1": 0.37, "source": "Table 4"},
+    {"experiment_id": "bert_weighted", "method": "BERT + Weighted Loss", "category": "model_level", "accuracy": 0.90, "macro_f1": 0.78, "hate_recall": 0.58, "hate_f1": 0.51, "source": "Table 4"},
+    {"experiment_id": "bert_focal", "method": "BERT + Focal Loss", "category": "model_level", "accuracy": 0.90, "macro_f1": 0.75, "hate_recall": 0.43, "hate_f1": 0.45, "source": "Table 4"},
+    {"experiment_id": "svm_weighted_undersampling", "method": "SVM + Weighted + Undersampling", "category": "hybrid", "accuracy": 0.80, "macro_f1": 0.67, "hate_recall": 0.69, "hate_f1": 0.35, "source": "Table 5"},
+    {"experiment_id": "bert_focal_oversampling", "method": "BERT + Focal + Oversampling", "category": "hybrid", "accuracy": 0.91, "macro_f1": 0.75, "hate_recall": 0.39, "hate_f1": 0.43, "source": "Table 5"},
+    {"experiment_id": "svm_oversampling_weighted", "method": "SVM + Oversampling + Weighted", "category": "hybrid", "accuracy": 0.87, "macro_f1": 0.68, "hate_recall": 0.31, "hate_f1": 0.32, "source": "Table 5"},
+    {"experiment_id": "bert_oversampling_weighted", "method": "BERT + Oversampling + Weighted", "category": "hybrid", "accuracy": 0.81, "macro_f1": 0.77, "hate_recall": 0.44, "hate_f1": 0.48, "source": "Table 5"},
+    {"experiment_id": "bert_undersampling_focal", "method": "BERT + Undersampling + Focal", "category": "hybrid", "accuracy": 0.91, "macro_f1": 0.75, "hate_recall": 0.40, "hate_f1": 0.44, "source": "Table 5"},
+    {"experiment_id": "bert_undersampling_weighted", "method": "BERT + Undersampling + Weighted", "category": "hybrid", "accuracy": 0.90, "macro_f1": 0.77, "hate_recall": 0.59, "hate_f1": 0.50, "source": "Table 5 (Optimal selected model)"},
+    {"experiment_id": "svm_smote_weighted", "method": "SVM + SMOTE + Weighted", "category": "hybrid", "accuracy": 0.85, "macro_f1": 0.68, "hate_recall": 0.45, "hate_f1": 0.33, "source": "Table 5"},
+    {"experiment_id": "bert_smote_focal", "method": "BERT + SMOTE + Focal", "category": "hybrid", "accuracy": 0.46, "macro_f1": 0.41, "hate_recall": 0.63, "hate_f1": 0.14, "source": "Table 5"},
+    {"experiment_id": "bert_smote_weighted", "method": "BERT + SMOTE + Weighted", "category": "hybrid", "accuracy": 0.43, "macro_f1": 0.38, "hate_recall": 0.59, "hate_f1": 0.14, "source": "Table 5"}
+  ]
+}
